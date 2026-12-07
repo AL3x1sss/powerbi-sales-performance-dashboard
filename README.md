@@ -12,6 +12,7 @@ The dashboard was developed to answer the following business questions:
 - What are the key trends driving business growth?
 
 **Dashboard Pages**
+
 **1. Executive Sales Overview**
 Provides a high-level view of organizational performance through key metrics and summary visualizations.
 
