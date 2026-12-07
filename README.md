@@ -29,7 +29,7 @@ Visuals:
 
 Key Insight:
 - Government represents the largest revenue-generating segment, contributing approximately 44% of total sales.
-- 
+
 
 **2. Product Performance Analysis**
 Evaluates revenue and profitability across products to identify top-performing product lines.
@@ -47,6 +47,7 @@ Visuals:
 
 Key Insight:
 - Paseo generated the highest overall revenue and profit, making it the strongest-performing product in the portfolio.
+
 
 
 **3. Executive Insights & Segmentation**
