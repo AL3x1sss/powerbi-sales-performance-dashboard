@@ -1,4 +1,4 @@
-# Power BI Sales Performance Dashboard
+# Sales Performance Power BI Dashboard
 
 **Project Overview**
 This project is a multi-page Power BI dashboard designed to provide executive-level insights into sales performance, profitability, product performance, and customer segmentation. The dashboard enables business stakeholders to monitor key performance indicators, evaluate product profitability, analyze growth trends, and understand the impact of discounting strategies on revenue and profit generation.
